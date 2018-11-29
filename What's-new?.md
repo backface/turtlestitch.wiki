@@ -1,16 +1,15 @@
-# Embroidery category / Stitch types
+## Embroidery category / Stitch types
 
-# Colors
+##  Colors
 
 Pen 
-
-# turtle menu
+##  turtle menu
 
 viewing options (show/hide grid, etc.)
 default colors for background and pen
 
 
-# Other new blocks
+## Other new blocks
 
 Operators: PI
 Move: point towards x y
@@ -18,7 +17,7 @@ Sensing: proxied URL
 Other: zoom to fit
 Pen: pen size (reporter), set opacity to, change opacity by, opacity (reporter)
 
-# Export
+##  Export
 
 new:
  - ignore colors during export
