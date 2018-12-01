@@ -31,18 +31,19 @@ The Embroidery category has all embroidery-specific blocks and introduces a numb
 
 Instead of a "move 100 by 10" in older versions of TurtleStitch, you would now use a "running stitch by 10" and then just use a "move 100" commands. This will now create a line with a distance of 100 steps segemented into 10 stitches with a length of 10 steps each. All of these stitch types will auto adjust, that means if you have defined a running stitch by 10 but then move 98 and not 100 it will adjust the segment length to 9.9, so it tries to figure out the closed length possible that is a divider of the distance moved (Should there be some remainder it will be drawn as a simple line).
 
+
 Most of the stitch types have an option for the length of a segement, some of them for width of the pattern. Density in zigzag and z-stitch is the length of one full cycle, one full zigzag (or "wavelength").
 All of them have an option for "center" true/false that relates to the turtle and the width of the stitch type pattern, whether the turtle is positioned in the center or on top of the stitch pattern.
 
-"triple run" is a stitch that goes back and forth (also known as bean stitch).On the display it looks the same as a single line, but it will be thicker when stitched (as each line segment is stitched three times)
+**triple run** is a stitch that goes back and forth (also known as bean stitch).On the display it looks the same as a single line, but it will be thicker when stitched (as each line segment is stitched three times)
 
 "cross stitch" is a version of the cross stitch with a variable length and width. 
 
-"zigzag" creates a zigzaged line, "z-stitch" as well, but with a different pattern.
+"zigzag" creates a zigzagged line, "z-stitch" as well, but with a different pattern.
 
 "satin stitch" is a very dense zigzag.
 
-"tatami" is a fill stitch. It draws dense lines and it is segmented into smaller stitches again (with the interval being what length is for the running stitch) with a variable offset, so variable fill patterns can be created.
+"tatami stitch" is a fill stitch. It draws dense lines next to each other and it is segmented itself into smaller stitches again (with the interval being what length is for the running stitch) and with a variable offset, so variable fill patterns can be created.
 
 To define jump stitches use jump on / jump off (these are just renamed versions of pen up / pen down from the pen category)
 
