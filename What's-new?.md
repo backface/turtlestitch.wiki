@@ -1,16 +1,15 @@
 
 Whereas the first two releases "Amsterdam" (1.0) and "Bordeaux" (2.0) were mostly proof-of-concept and prototype releases, with the second version being a complete rework of the first, the new release "Whizzy needle" does not introduce major background changes but adds a lot of improvements and significant changes in user interface and production quality.
 
-In short, there finally is - amongst others - color support, various stitch types, fonts, PNG export and ?? MULTIPLE SPRITES?? support next to a lot of bug fixes - having access to a professional machine really helped in finding all the quirks in the embroidery file encoding process. On the platform side, we added tagging support and remix history.
+In short, there finally is - amongst others - color support, various stitch types, fonts, PNG export and ?? MULTIPLE SPRITES?? support and, of course, a lot of bug fixes (having access to a professional machine really helped in finding all the quirks in the embroidery file encoding process. On the platform side, we added tagging support and remix history.
 
 Our community of users grew surprisingly fast and it turned out there are two major use cases for TurtleStitch:
-
 The first one, and what was intended from the very beginning as reflected by the project name, is of course in creating embroidery patterns. The second one is in creating vector graphics (SVG). It was always possible but honestly, its support was a bit clumsy in the early days. Nevertheless, our users picked it up and used it to create designs they then fed to laser cutters or plotters, I myself started using turtleStitch to create quick sketches and prototypes for generative (design) elements. The new release takes these distinctive use cases into account by re-organizing the categories: 
 
 There is a new category "embroidery" that holds all the blocks dealing with embroidery related functionality, the old "Pen" category holds the block that only makes sense for SVG generation and a new "color" category has the blocks that deal with colors and can be used for both (with different limitations, see below)
 has.
 
-If you are coming from an old version of TurtleStitch, the first thing you might notice is that the "move steps in/by" blocks are gone - at least from the block selection. They still exist in the background for compatibility reasons - to keep old projects running - but with this release, we introduce a new concept of stitch segmentation. Instead of assigning segment lenth or number to each "move" or "goto" blocks, you now define a running stitch once (or any other stitch type), and it will be applied to all commands that follow in your script (or until you reset or choose another stitch type). 
+If you are coming from an old version of TurtleStitch, the first thing you might notice is that the "move steps in/by" blocks are gone - at least from the block selection. They still exist in the background for compatibility reasons (to keep old projects running) but with this release, we introduce a new concept of stitch segmentation. Instead of assigning segment lenth or number to each "move" or "goto" block, you now define a running stitch once (or any other stitch type), and it will be applied to all commands that follow in your script (or until you reset or choose another stitch type). 
 Take a look into the "embroidery" category or read more on stitch types below.
 
 So here is what's new and what you should know in more details
@@ -28,6 +27,24 @@ There are blocks to change opacity and pen size and these settings will also be 
 
 ## Embroidery category / Stitch type
 
+The Embroidery category has all embroidery-specific blocks and introduces a number of common stitch types: running stitch, a triple run (bean) stitch, cross stitch, zigzag and z-stitch as well as satin and tatami stitch. All of these stitch types have a few options and you add them once to your script and the will be applied to all move or goto blocks that follow or until you define a new stitch type or reset them either with "reset" or "stop running". 
+
+Instead of a "move 100 by 10" in older versions of TurtleStitch, you would now use a "running stitch by 10" and then just use a "move 100" commands. This will now create a line with a distance of 100 steps segemented into 10 stitches with a length of 10 steps each. All of these stitch types will auto adjust, that means if you have defined a running stitch by 10 but then move 98 and not 100 it will adjust the segment length to 9.9, so it tries to figure out the closed length possible that is a divider of the distance moved (Should there be some remainder it will be drawn as a simple line).
+
+Most of the stitch types have an option for the length of a segement, some of them for width of the pattern. Density in zigzag and z-stitch is the length of one full cycle, one full zigzag (or "wavelength").
+All of them have an option for "center" true/false that relates to the turtle and the width of the stitch type pattern, whether the turtle is positioned in the center or on top of the stitch pattern.
+
+"triple run" is a stitch that goes back and forth (also known as bean stitch).On the display it looks the same as a single line, but it will be thicker when stitched (as each line segment is stitched three times)
+
+"cross stitch" is a version of the cross stitch with a variable length and width. 
+
+"zigzag" creates a zigzaged line, "z-stitch" as well, but with a different pattern.
+
+"satin stitch" is a very dense zigzag.
+
+"tatami" is a fill stitch. It draws dense lines and it is segmented into smaller stitches again (with the interval being what length is for the running stitch) with a variable offset, so variable fill patterns can be created.
+
+To define jump stitches use jump on / jump off (these are just renamed versions of pen up / pen down from the pen category)
 
 ## Font support
 
