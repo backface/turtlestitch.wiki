@@ -1,4 +1,6 @@
 
+# TurtleStitch 2.5 - Whizzy needle
+
 Whereas the first two releases "Amsterdam" (1.0) and "Bordeaux" (2.0) were mostly proof-of-concept and prototype releases, with the second version being a complete rework of the first, the new release "Whizzy needle" does not introduce major background changes but adds a lot of improvements and significant changes in user interface and production quality.
 
 In short, there finally is - amongst others - [color support](#color-support), [font support](#font-support),  a new [embroidery category with stitch types](#embroidery-category--stitch-types), [PNG export](#pen-category--svg-support), ??MULTIPLE SPRITES?? and, of course, a lot of **bug fixes** (having access to a professional machine really helped in finding all the quirks in the embroidery file encoding process.  
