@@ -23,15 +23,15 @@ Instead of a _"move 100 by 10"_ in older versions of TurtleStitch, you would now
 Most of the stitch types have an option for the length of a segment, some of them also for the width of the pattern. Density in zigzag and z-stitch is the length of one full cycle, one full zigzag (or "wavelength").
 All of them have an option for "center" true/false that relates to the turtle and the width of the stitch type pattern, whether the turtle is positioned in the center or on top of the stitch pattern.
 
-**triple run** is a stitch that goes back and forth (also known as bean stitch).On the display, it looks the same as a single line, but it will be thicker when stitched (as each line segment is stitched three times)
+* **triple run** is a stitch that goes back and forth (also known as bean stitch).On the display, it looks the same as a single line, but it will be thicker when stitched (as each line segment is stitched three times)
 
-**cross stitch** is a version of the cross stitch with a variable length and width. 
+* **cross stitch** is a version of the cross stitch with a variable length and width. 
 
-**zigzag** creates a zigzagged line,**z-stitch** as well, but with a different pattern.
+* **zigzag** creates a zigzagged line,**z-stitch** as well, but with a different pattern.
 
-**satin stitch** is a very dense zigzag.
+* **satin stitch** is a very dense zigzag.
 
-**tatami stitch** is a fill stitch. It draws dense lines next to each other and it is segmented itself into smaller stitches again (with the interval being what length is for the running stitch) and with a variable offset so that variable fill patterns can be created.
+* **tatami stitch** is a fill stitch. It draws dense lines next to each other and it is segmented itself into smaller stitches again (with the interval being what length is for the running stitch) and with a variable offset so that variable fill patterns can be created.
 
 To define jump stitches use **jump on / jump off** (these are just renamed versions of pen up / pen down from the pen category)
 
