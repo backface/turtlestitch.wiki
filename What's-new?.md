@@ -49,7 +49,7 @@ To define jump stitches use **jump on / jump off** (these are just renamed versi
 
 ## Pen category / SVG support
 
-There are blocks to change **opacity** and **pen size** and these settings will also be exported as stroke styles into SVG and PNG files. SVG files render the lines strings with round line caps.
+You don't need this category anymore if you create embroidery patterns. There are some news for those who create vector graphics though: We have new blocks to change **opacity** and **pen size** and these settings will also be exported as stroke styles into SVG and PNG files. SVG files will render the lines strings with round line caps.
 
 
 ##  Color support
