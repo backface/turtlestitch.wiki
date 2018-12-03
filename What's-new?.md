@@ -7,8 +7,10 @@ In short, there finally is - amongst others - [color support](#color-support), [
 
 On the platform side, we added [tagging](#tagging) support and the display of the remix history.
 
-Our community of users grew surprisingly fast and it turned out there are two major use cases for TurtleStitch:
-The first one, and what was intended from the very beginning as reflected by the project name, is of course in creating embroidery patterns. The second one is in creating vector graphics (SVG). It was always possible but honestly, its support was a bit clumsy in the early days. Nevertheless, our users picked it up and used it to create designs they then fed to laser cutters or plotters, I myself started using turtleStitch to create quick sketches and prototypes for generative (design) elements.  
+Our community of users grew surprisingly fast and it turned out there are two major use cases for TurtleStitch:  
+The first one, and what was intended from the very beginning as reflected by the project name, is of course in creating embroidery patterns.   
+The second one is in creating vector graphics (SVG). It was always possible - Embroideries are vector graphics after all - honestly, its support was a bit clumsy in the early days.  
+Nevertheless, our users picked it up and used it to create designs they then fed to laser cutters or plotters, I myself started using turtleStitch to create quick sketches and prototypes for generative (design) elements.  
 
 The new release takes the distinctive use cases into account by re-organizing the categories: 
 There is a new category "[embroidery](#embroidery-category--stitch-types)" that holds all the blocks dealing with embroidery related functionality, the old "[pen](#pen-category--svg-support)" category has the blocks that only makes sense for SVG generation and a new "[color](#color-support)" category includes mostly new blocks that deal with colors and can be used for both.
