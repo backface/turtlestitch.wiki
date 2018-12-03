@@ -62,9 +62,9 @@ New options include a setting for your preferred background color and default pe
 
 ## Other new blocks
 
-Operators: PI \\
-Move: point towards x y
-Sensing: proxied URL (requests an URL via a CORS proxy running on turtlestitch.org)
+Operators: PI   
+Move: point towards x y  
+Sensing: proxied URL (requests an URL via a CORS proxy running on turtlestitch.org)  
 Other: zoom to fit 
 Pen: pen size (reporter), set opacity to, change opacity by, opacity (reporter)
 
