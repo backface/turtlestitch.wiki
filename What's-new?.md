@@ -70,7 +70,7 @@ Other: zoom to fit
 Pen: pen size (reporter), set opacity to, change opacity by, opacity (reporter)  
 
 
-## tags
+## tagging
 
 On a project's initial save into the cloud you now have the option to tag them with tags of your choice. 
 Tags for existing projects can only be edited via the cloud platform.
