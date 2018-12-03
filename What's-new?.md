@@ -13,7 +13,7 @@ Our community of users grew surprisingly fast and it turned out there are two ma
 
 * The second one is in **creating vector graphics** (SVG) - be it for laser cutters, engravers, for print or for screen.
 
-It was always possible to export SVG files from the very beginning - embroidery patterns are vector graphics after all - honestly, its support was a bit clumsy in the early days.  Nevertheless, our users picked it up and used it to create designs they then fed to laser cutters or plotters, I myself started using turtleStitch to create quick sketches and prototypes for generative (design) elements.  
+It was always possible to export SVG files from the very beginning - embroidery patterns are vector graphics after all - honestly, its support was a bit clumsy in the early days.  Nevertheless, our users picked it up and used it to create designs they then fed to laser cutters or plotters, I myself started using it to create quick sketches and prototypes for generative (design) elements.  
 
 The new release takes the distinctive use cases into account by re-organizing the categories: 
 There is a new category "[embroidery](#embroidery-category--stitch-types)" that holds all the blocks dealing with embroidery related functionality, the old "[pen](#pen-category--svg-support)" category has the blocks that only makes sense for SVG generation and a new "[color](#color-support)" category includes mostly new blocks that deal with colors and can be used for both.
