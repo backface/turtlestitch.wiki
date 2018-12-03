@@ -34,11 +34,15 @@ All of them have an option for "center" true/false that relates to the turtle an
 
 * **cross stitch** is a version of the cross stitch with a variable length and width. 
 
-* **zigzag** creates a zigzagged line,**z-stitch** as well, but with a different pattern.
+* **zigzag** creates a zigzagged line
+
+* **z-stitch** makes a zigzag line as well, but with a different pattern.
 
 * **satin stitch** is a very dense zigzag.
 
-* **tatami stitch** is a fill stitch. It draws dense lines next to each other and it is segmented itself into smaller stitches again (with the interval being what length is for the running stitch) and with a variable offset so that variable fill patterns can be created.
+* **tatami stitch** is a fill stitch. It draws dense lines next to each other and it is segmented itself into smaller stitches again (with the interval being what length is for the running stitch) and with a variable offset so that variable fill patterns can be created.https://edutechwiki.unige.ch/en/Embroidery_stitch_type
+
+If all of this sounds too strange for you, there is a good intro to the various stitch types on the [EduTechWiki](https://edutechwiki.unige.ch/en/Embroidery_stitch_type)
 
 To define jump stitches use **jump on / jump off** (these are just renamed versions of pen up / pen down from the pen category)
 
