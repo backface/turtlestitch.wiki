@@ -11,8 +11,7 @@ The first one, and what was intended from the very beginning as reflected by the
 The new release takes the distinctive use cases into account by re-organizing the categories: 
 There is a new category "[embroidery](#embroidery-category--stitch-types)" that holds all the blocks dealing with embroidery related functionality, the old "[pen](#pen-category--svg-support)" category has the blocks that only makes sense for SVG generation and a new "[color](#color-support)" category includes mostly new blocks that deal with colors and can be used for both.
 
-If you are coming from an old version of TurtleStitch, the first thing you might notice is that the _"move steps in/by"_ blocks are gone - at least from the block selection. They still exist in the background for compatibility reasons (to keep old projects running), but with this release, we introduce a new concept of stitch segmentation. Instead of assigning segment length or number to each _"move"_ or _"goto"_ block, you now define a running stitch once (or any other stitch type), and it will be applied to all commands that follow in your script (or until you reset or choose another stitch type).  
-Take a look into the "embroidery" category or read more on stitch types below.
+If you are coming from an old version of TurtleStitch, the first thing you might notice is that the _"move steps in/by"_ blocks are gone - at least from the block selection. They still exist in the background for compatibility reasons (to keep old projects running), but with this release, we introduce a new concept of stitch segmentation. Instead of assigning segment length or number to each _"move"_ or _"goto"_ block, you now define a running stitch once (or any other stitch type), and it will be applied to all commands that follow in your script (or until you reset or choose another stitch type). Take a look into the "embroidery" category or read more on [stitch types](#embroidery-category--stitch-types) below.
 
 
 ## Embroidery category / Stitch types
@@ -50,8 +49,7 @@ You'll also find a new export option "**ignore colors during export"**, in case 
 
 ## Font support
 
-TurtleStitch got its own font! It's an adaption of [A.V. Hersheys's Simplex vector font](https://en.wikipedia.org/wiki/Hershey_fonts) and designed to be flexible. It defines a movement pattern that minimizes jump stitches and can be stitched in various ways with a running stitch or stitch pattern of your choice. You can render the text with a triple stitch, or a satin stitch - it's up to you, just define your stitch type before you draw the text. 
-If no stitch type is defined, the text is drawn according to Hersheys's original font data.
+TurtleStitch got its own font! It's an adaption of [A.V. Hersheys's Simplex vector font](https://en.wikipedia.org/wiki/Hershey_fonts) and designed to be flexible. It defines a movement pattern that minimizes jump stitches and can be stitched in various ways with a running stitch or stitch pattern of your choice. You can render the text with a triple stitch, or a satin stitch - it's up to you, just define your stitch type before you write the text with the **draw text** block. If no stitch type is defined, the text is drawn according to Hersheys's original font data.
 
 
 ##  Turtle menu
@@ -63,11 +61,11 @@ New options include a setting for your preferred background color and default pe
 
 ## Other new blocks
 
-Operators: PI   
-Move: point towards x y  
-Sensing: proxied URL (requests an URL via a CORS proxy running on turtlestitch.org)  
-Other: zoom to fit  
-Pen: pen size (reporter), set opacity to, change opacity by, opacity (reporter)  
+Operators: **PI**   
+Move: **point towards x y**  
+Sensing: **proxied URL** (requests an URL via a CORS proxy running on turtlestitch.org)  
+Other: **zoom to fit**  
+Pen: **pen size** (reporter), **set opacity to**, **change opacity by**, **opacity** (reporter)  
 
 
 ## tagging
