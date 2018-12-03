@@ -1,5 +1,5 @@
 
-# TurtleStitch 2.5 - Whizzy needle
+# TurtleStitch 2.5 The Whizzy Needle
 
 Whereas the first two releases "Amsterdam" (1.0) and "Bordeaux" (2.0) were mostly proof-of-concept and prototype releases, with the second version being a complete rework of the first, the new release "Whizzy needle" does not introduce major background changes but adds a lot of improvements and significant changes in user interface and production quality.
 
