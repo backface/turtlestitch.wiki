@@ -51,7 +51,7 @@ There are blocks to change **opacity** and **pen size** and these settings will 
 ##  Color support
 
 Color support is now functional in all exported file formats depending on the format's limitations. DST and EXP embroidery files only encode color change events but do not include further information about the colors itself (We might look into other formats in the future).
-You'll also find a new export option "**ignore colors during export"**, in case you want to export a multicolor pattern as a single color pattern.
+You'll also find a new export option "**ignore colors during export"**, in case you want to export a multicolor pattern as a single color one.
 
 
 ## Font support
