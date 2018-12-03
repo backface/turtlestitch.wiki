@@ -14,11 +14,6 @@ Take a look into the "embroidery" category or read more on stitch types below.
 
 So here is what's new and what you should know in more details
 
-## Pen category / SVG support
-
-There are blocks to change **opacity** and **pen size** and these settings will also be exported as stroke styles into SVG and PNG files. SVG files render the lines strings with linecap round.
-
-
 ## Embroidery category / Stitch type
 
 The Embroidery category has all embroidery-specific blocks and introduces a number of common stitch types: **running stitch, a triple run (bean) stitch, cross stitch, zigzag** and **z-stitch** as well as **satin** and **tatami stitch**. All of these stitch types have a few options and you add them once to your script and the will be applied to all move or goto blocks that follow or until you define a new stitch type or reset them either with _"reset"_ or _"stop running"_. 
@@ -41,6 +36,11 @@ All of them have an option for "center" true/false that relates to the turtle an
 To define jump stitches use **jump on / jump off** (these are just renamed versions of pen up / pen down from the pen category)
 
 
+## Pen category / SVG support
+
+There are blocks to change **opacity** and **pen size** and these settings will also be exported as stroke styles into SVG and PNG files. SVG files render the lines strings with linecap round.
+
+
 ##  Color support
 
 Color support is now functional in all exported file formats depending on the format's limitations. DST and EXP embroidery files only encode color change events but do not include further information about the colors itself (We might look into other formats in the future).
@@ -49,8 +49,8 @@ You'll also find a new export option "**ignore colors during export"**, in case 
 
 ## Font support
 
-Turtlestitch got its own font! It's an adaption of [asdfasdf](https://en.wikipedia.org/wiki/Hershey_fonts) and designed to be flexible. It defines a movement pattern that minimizes jump stitches and can be stitched in various ways with a running stitch or stitch pattern of your choice. You can render the text with a triple stitch, or a satin stitch - it's up to you, just define your stitch type before you draw the text. 
-If no stitch type is defined the text is drawn according to Hersheys's original font data
+TurtleStitch got its own font! It's an adaption of [A.V. Hersheys's Simplex vector font](https://en.wikipedia.org/wiki/Hershey_fonts) and designed to be flexible. It defines a movement pattern that minimizes jump stitches and can be stitched in various ways with a running stitch or stitch pattern of your choice. You can render the text with a triple stitch, or a satin stitch - it's up to you, just define your stitch type before you draw the text. 
+If no stitch type is defined the text is drawn according to Hersheys's original font data.
 
 
 ##  Turtle menu
@@ -62,7 +62,7 @@ New options include a setting for your preferred background color and default pe
 
 ## Other new blocks
 
-Operators: PI
+Operators: PI \\
 Move: point towards x y
 Sensing: proxied URL (requests an URL via a CORS proxy running on turtlestitch.org)
 Other: zoom to fit 
