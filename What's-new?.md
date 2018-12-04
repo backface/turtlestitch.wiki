@@ -13,19 +13,19 @@ Our community of users grew surprisingly fast and it turned out there are two ma
 
 * The second one is in **creating vector graphics** (SVG) - be it for laser cutters, engravers, for print or for screen.
 
-It was always possible to export SVG files from the very beginning - embroidery patterns are vector graphics after all - honestly, its support was a bit clumsy in the early days.  Nevertheless, our users picked it up and used it to create designs they then fed to laser cutters or plotters, I myself started using it to create quick sketches and prototypes for generative (design) elements.  
+It was always possible to export SVG files from the very beginning - embroidery patterns are vector graphics after all - but, honestly, its support was a bit clumsy in the early days.  Nevertheless, our users picked it up and used it to create designs they then fed to laser cutters or plotters, I myself started using it to create quick sketches and prototypes for generative (design) elements.  
 
 The new release takes the distinctive use cases into account by re-organizing the categories: 
 There is a new category "[embroidery](#embroidery-category--stitch-types)" that holds all the blocks dealing with embroidery related functionality, the old "[pen](#pen-category--svg-support)" category has the blocks that only makes sense for SVG generation and a new "[color](#color-support)" category includes mostly new blocks that deal with colors and can be used for both.
 
-If you are coming from an old version of TurtleStitch, the first thing you might notice is that the _"move steps in/by"_ blocks are gone - at least from the block selection. They still exist in the background for compatibility reasons (to keep old projects running), but with this release, we introduce a new concept of stitch segmentation. Instead of assigning segment length or number to each _"move"_ or _"goto"_ block, you now define a running stitch once (or any other stitch type), and it will be applied to all commands that follow in your script (or until you reset or choose another stitch type). Take a look into the "embroidery" category or read more on [stitch types](#embroidery-category--stitch-types) below.
+If you are coming from an old version of TurtleStitch, the first thing you might notice is that the _"move steps in/by"_ blocks are gone - at least from the block selection. They still exist in the background for compatibility reasons (to keep old projects running), but with "Whizzy Needle", we introduce a new concept of stitch segmentation: Instead of assigning segment length or number to variations of _"move"_ or _"goto"_ blocks, you now define a running stitch once (or any other stitch type), and it will be applied to all commands that follow in your script (or until you reset or choose another stitch type). Take a look into the "embroidery" category or read more on [stitch types](#embroidery-category--stitch-types) below.
 
 
 ## Embroidery category / Stitch types
 
-The Embroidery category has all embroidery-specific blocks and introduces some common stitch types: **running stitch, a triple run (bean) stitch, cross stitch, zigzag** and **z-stitch** as well as **satin** and **tatami stitch**. All of these stitch types have a few options and you add them once to your script, and the will be applied to all move or goto blocks that follow or until you define a new stitch type or reset them either with _"reset"_ or _"stop running"_. 
+The Embroidery category has all embroidery-specific blocks and introduces some common stitch types: **running stitch, a triple run (bean) stitch, cross stitch, zigzag** and **z-stitch** as well as **satin** and **tatami stitch**. All of these stitch types have a few options and you add them once to your script, it will then be applied to all move or goto blocks that follow or until you define a new stitch type or reset them either with _"reset"_ or _"stop running"_. 
 
-Instead of using _move 100 by 10_ commands as in the old version of TurtleStitch, you would now use a _running stitch by 10_ and then simply _move 100_. This will create a line with a distance of 100 steps segmented into ten stitches with a length of 10 steps each. All of these stitch types will auto adjust, that means if you have defined a running stitch by 10 but then move 98 and not 100 it will adjust the segment length to 9.8, trying to figure out the closed length possible that is a divider of the distance to be moved (Should there be some remainder, it will be drawn as a simple line).
+Instead of using _move 100 by 10_ commands as in the old version of TurtleStitch, you would now use a _running stitch by 10_ and then simply _move 100_. This will create a line with a distance of 100 steps segmented into ten stitches with a length of 10 steps each. All of these stitch types will auto adjust, that means if you have defined a running stitch by 10 but then move 98 and not 100 it will adjust the segment length to 9.8, trying to figure out the closed length possible that is a divider of the distance to be moved without remainder (Should there be remainder, it will be drawn as a simple line).
 
 Most of the stitch types have an option for the length of a segment, some of them also for the width of the pattern. Density in zigzag and z-stitch is the length of one full cycle, one full zigzag (or "wavelength").
 All of them have an option for "center" true/false that relates to the turtle and the width of the stitch type pattern, whether the turtle is positioned in the center or on top of the stitch pattern.
@@ -42,19 +42,22 @@ All of them have an option for "center" true/false that relates to the turtle an
 
 * **tatami stitch** is a fill stitch. It draws dense lines next to each other and it is segmented itself into smaller stitches again (with the interval being what length is for the running stitch) and with a variable offset so that variable fill patterns can be created.
 
-If all of this sounds strange to you, there is a good intro to the various stitch types on the [EduTechWiki](https://edutechwiki.unige.ch/en/Embroidery_stitch_type)
+If all of this sounds strange to you, there also is a good intro to various stitch types on the [EduTechWiki](https://edutechwiki.unige.ch/en/Embroidery_stitch_type)
 
-To define jump stitches use **jump on / jump off** (these are just renamed versions of pen up / pen down from the pen category)
+To define jump stitches we now recommend to use **jump on / jump off** (these are basically renamed versions of pen up / pen down from the pen category)
 
 
 ## Pen category / SVG support
 
-You don't need this category anymore if you create embroidery patterns. There are some news for those who create vector graphics though: We have new blocks to change **opacity** and **pen size** and these settings will also be exported as stroke styles into SVG and PNG files. SVG files will render the lines strings with round line caps.
+You don't need this category anymore if you create embroidery patterns. There are some news for those who create vector graphics though: We have new blocks to change **opacity** and **pen size** and these settings will also be exported as stroke styles into SVG and PNG files. 
+
+SVG files will encode the lines strings with round line caps.
 
 
 ##  Color support
 
 Color support is now functional in all exported file formats depending on the format's limitations. DST and EXP embroidery files only encode color change events but do not include further information about the colors itself (We might look into other formats in the future).
+
 You'll also find a new export option "**ignore colors during export"**, in case you want to export a multicolor pattern as a single color one.
 
 
@@ -67,7 +70,7 @@ TurtleStitch got its own font! It's an adaption of [A.V. Hersheys's Simplex vect
 
 All viewing options (show/hide grid, inch/millimeters, etc.) moved to a new "turtle" settings menu. These settings are now persistent (stored in your browser's local storage).
 
-New options include a setting for your preferred background color and default pen color.
+New options include a setting for preferred background color and default pen color.
 
 
 ## Other new blocks
@@ -82,4 +85,4 @@ Pen: **pen size** (reporter), **set opacity to**, **change opacity by**, **opaci
 ## tagging
 
 On a project's initial save into the cloud you now have the option to tag them with tags of your choice. 
-Tags for existing projects can only be edited via the cloud platform.
+Tags for existing projects can be edited via the cloud platform.
