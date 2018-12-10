@@ -23,6 +23,8 @@ If you are coming from an old version of TurtleStitch, the first thing you might
 
 ## Embroidery category / Stitch types
 
+![](https://www.turtlestitch.org/static/img/doc/stitchtypes_stitched.png)
+
 The Embroidery category has all embroidery-specific blocks and introduces some common stitch types: **running stitch, a triple run (bean) stitch, cross stitch, zigzag** and **z-stitch** as well as **satin** and **tatami stitch**. All of these stitch types have a few options and you add them once to your script, it will then be applied to all move or goto blocks that follow or until you define a new stitch type or reset them either with _"reset"_ or _"stop running"_. 
 
 ![](https://www.turtlestitch.org/static/img/doc/running_stitch.png)
@@ -37,7 +39,7 @@ All of them have an option for "center" true/false that relates to the turtle an
 
 * **cross stitch** is a version of the cross stitch with a variable length and width. 
 
-![](https://www.turtlestitch.org/static/img/doc/crossstitch.png)
+![](https://www.turtlestitch.org/static/img/doc/crosstitch.png)
 
 * **zigzag** creates a zigzagged line
 
