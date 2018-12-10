@@ -23,7 +23,7 @@ If you are coming from an old version of TurtleStitch, the first thing you might
 
 ## Embroidery category / Stitch types
 
-![](https://www.turtlestitch.org/static/img/doc/stitchtypes_stitched.png) ![](https://www.turtlestitch.org/static/img/doc/stitchtypes.png)
+![](https://www.turtlestitch.org/static/img/doc/stitchtypes_stitched_part.png) ![](https://www.turtlestitch.org/static/img/doc/stitchtypes.png)
 
 The Embroidery category has all embroidery-specific blocks and introduces some common stitch types: **running stitch, a triple run (bean) stitch, cross stitch, zigzag** and **z-stitch** as well as **satin** and **tatami stitch**. All of these stitch types have a few options and you add them once to your script, it will then be applied to all move or goto blocks that follow or until you define a new stitch type or reset them either with _"reset"_ or _"stop running"_. 
 
@@ -72,9 +72,13 @@ SVG files will encode the lines strings with round line caps.
 
 ##  Color support
 
+
+![](https://www.turtlestitch.org/static/img/doc/setcolorto.png)
+
 Color support is now functional in all exported file formats depending on the format's limitations. DST and EXP embroidery files only encode color change events but do not include further information about the colors itself (We might look into other formats in the future).
 
-![](https://www.turtlestitch.org/static/img/doc/setcolor.png)
+![](https://www.turtlestitch.org/static/img/doc/colorcat.png)
+
 
 You'll also find a new export option "**ignore colors during export"**, in case you want to export a multicolor pattern as a single color one.
 
