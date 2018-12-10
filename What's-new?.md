@@ -23,13 +23,13 @@ If you are coming from an old version of TurtleStitch, the first thing you might
 
 ## Embroidery category / Stitch types
 
-![](https://www.turtlestitch.org/static/img/doc/stitchtypes_stitched.png)
+![](https://www.turtlestitch.org/static/img/doc/stitchtypes_stitched.png) ![](https://www.turtlestitch.org/static/img/doc/stitchtypes.png)
 
 The Embroidery category has all embroidery-specific blocks and introduces some common stitch types: **running stitch, a triple run (bean) stitch, cross stitch, zigzag** and **z-stitch** as well as **satin** and **tatami stitch**. All of these stitch types have a few options and you add them once to your script, it will then be applied to all move or goto blocks that follow or until you define a new stitch type or reset them either with _"reset"_ or _"stop running"_. 
 
-![](https://www.turtlestitch.org/static/img/doc/running_stitch.png)
-
 Instead of using _move 100 by 10_ commands as in the old version of TurtleStitch, you would now use a _running stitch by 10_ and then simply _move 100_. This will create a line with a distance of 100 steps segmented into ten stitches with a length of 10 steps each. All of these stitch types will auto adjust, that means if you have defined a running stitch by 10 but then move 98 and not 100 it will adjust the segment length to 9.8, trying to figure out the closed length possible that is a divider of the distance to be moved without remainder (Should there be remainder, it will be drawn as a simple line).
+
+![](https://www.turtlestitch.org/static/img/doc/running_stitch.png)
 
 Most of the stitch types have an option for the length of a segment, some of them also for the width of the pattern. Density in zigzag and z-stitch is the length of one full cycle, one full zigzag (or "wavelength").
 All of them have an option for "center" true/false that relates to the turtle and the width of the stitch type pattern, whether the turtle is positioned in the center or on top of the stitch pattern.
@@ -73,6 +73,8 @@ SVG files will encode the lines strings with round line caps.
 ##  Color support
 
 Color support is now functional in all exported file formats depending on the format's limitations. DST and EXP embroidery files only encode color change events but do not include further information about the colors itself (We might look into other formats in the future).
+
+![](https://www.turtlestitch.org/static/img/doc/setcolor.png)
 
 You'll also find a new export option "**ignore colors during export"**, in case you want to export a multicolor pattern as a single color one.
 
