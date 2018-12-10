@@ -76,7 +76,7 @@ SVG files will encode the lines strings with round line caps.
 ##  Color support
 
 
-![](https://www.turtlestitch.org/static/img/doc/setcolorto.png)
+![](https://www.turtlestitch.org/static/img/doc/setcolorto.png) ![](https://www.turtlestitch.org/static/img/doc/setcolorbyhue.png)
 
 Color support is now functional in all exported file formats depending on the format's limitations. DST and EXP embroidery files only encode color change events but do not include further information about the colors itself (We might look into other formats in the future).
 
@@ -89,10 +89,12 @@ You'll also find a new export option "**ignore colors during export"**, in case 
 ## Font support
 
 
-![](https://www.turtlestitch.org/static/img/doc/drawtext.png)
+![](https://www.turtlestitch.org/static/img/doc/stitchedfont.png)
 
 TurtleStitch got its own font! It's an adaption of [A.V. Hersheys's Simplex vector font](https://en.wikipedia.org/wiki/Hershey_fonts) and designed to be flexible. It defines a movement pattern that minimizes jump stitches and can be stitched in various ways with a running stitch or stitch pattern of your choice. You can render the text with a triple stitch, or a satin stitch - it's up to you, just define your stitch type before you write the text with the **draw text** block. If no stitch type is defined, the text is drawn according to Hersheys's original font data.
 
+
+![](https://www.turtlestitch.org/static/img/doc/drawtext.png)
 
 ##  Turtle menu
 
@@ -117,3 +119,6 @@ Pen: **pen size** (reporter), **set opacity to**, **change opacity by**, **opaci
 
 On a project's initial save into the cloud you now have the option to tag them with tags of your choice. 
 Tags for existing projects can be edited via the cloud platform.
+
+
+![](https://www.turtlestitch.org/static/img/doc/tagsandremix.png)
