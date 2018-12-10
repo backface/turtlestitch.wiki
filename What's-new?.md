@@ -30,11 +30,14 @@ Instead of using _move 100 by 10_ commands as in the old version of TurtleStitch
 Most of the stitch types have an option for the length of a segment, some of them also for the width of the pattern. Density in zigzag and z-stitch is the length of one full cycle, one full zigzag (or "wavelength").
 All of them have an option for "center" true/false that relates to the turtle and the width of the stitch type pattern, whether the turtle is positioned in the center or on top of the stitch pattern.
 
+
 * **triple run** is a stitch that goes back and forth (also known as bean stitch).On the display, it looks the same as a single line, but it will be thicker when stitched (as each line segment is stitched three times)
 
 * **cross stitch** is a version of the cross stitch with a variable length and width. 
 
 * **zigzag** creates a zigzagged line
+
+![](https://www.turtlestitch.org/static/img/doc/zigzag.png)
 
 * **z-stitch** makes a zigzag line as well, but with a different pattern.
 
