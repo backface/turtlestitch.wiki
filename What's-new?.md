@@ -18,6 +18,9 @@ It was always possible to export SVG files from the very beginning - embroidery 
 The new release takes the distinctive use cases into account by re-organizing the categories: 
 There is a new category "[embroidery](#embroidery-category--stitch-types)" that holds all the blocks dealing with embroidery related functionality, the old "[pen](#pen-category--svg-support)" category has the blocks that only makes sense for SVG generation and a new "[color](#color-support)" category includes mostly new blocks that deal with colors and can be used for both.
 
+
+![](https://www.turtlestitch.org/static/img/doc/categories.png)
+
 If you are coming from an old version of TurtleStitch, the first thing you might notice is that the _"move steps in/by"_ blocks are gone - at least from the block selection. They still exist in the background for compatibility reasons (to keep old projects running), but with "Whizzy Needle", we introduce a new concept of stitch segmentation: Instead of assigning segment length or number to variations of _"move"_ or _"goto"_ blocks, you now define a running stitch once (or any other stitch type), and it will be applied to all commands that follow in your script (or until you reset or choose another stitch type). Take a look into the "embroidery" category or read more on [stitch types](#embroidery-category--stitch-types) below.
 
 
@@ -85,12 +88,18 @@ You'll also find a new export option "**ignore colors during export"**, in case 
 
 ## Font support
 
+
+![](https://www.turtlestitch.org/static/img/doc/drawtext.png)
+
 TurtleStitch got its own font! It's an adaption of [A.V. Hersheys's Simplex vector font](https://en.wikipedia.org/wiki/Hershey_fonts) and designed to be flexible. It defines a movement pattern that minimizes jump stitches and can be stitched in various ways with a running stitch or stitch pattern of your choice. You can render the text with a triple stitch, or a satin stitch - it's up to you, just define your stitch type before you write the text with the **draw text** block. If no stitch type is defined, the text is drawn according to Hersheys's original font data.
 
 
 ##  Turtle menu
 
 All viewing options (show/hide grid, inch/millimeters, etc.) moved to a new "turtle" settings menu. These settings are now persistent (stored in your browser's local storage).
+
+
+![](https://www.turtlestitch.org/static/img/doc/turtlemenu.png)
 
 New options include a setting for preferred background color and default pen color.
 
