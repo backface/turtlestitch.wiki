@@ -25,6 +25,8 @@ If you are coming from an old version of TurtleStitch, the first thing you might
 
 The Embroidery category has all embroidery-specific blocks and introduces some common stitch types: **running stitch, a triple run (bean) stitch, cross stitch, zigzag** and **z-stitch** as well as **satin** and **tatami stitch**. All of these stitch types have a few options and you add them once to your script, it will then be applied to all move or goto blocks that follow or until you define a new stitch type or reset them either with _"reset"_ or _"stop running"_. 
 
+![](https://www.turtlestitch.org/static/img/doc/running_stitch.png)
+
 Instead of using _move 100 by 10_ commands as in the old version of TurtleStitch, you would now use a _running stitch by 10_ and then simply _move 100_. This will create a line with a distance of 100 steps segmented into ten stitches with a length of 10 steps each. All of these stitch types will auto adjust, that means if you have defined a running stitch by 10 but then move 98 and not 100 it will adjust the segment length to 9.8, trying to figure out the closed length possible that is a divider of the distance to be moved without remainder (Should there be remainder, it will be drawn as a simple line).
 
 Most of the stitch types have an option for the length of a segment, some of them also for the width of the pattern. Density in zigzag and z-stitch is the length of one full cycle, one full zigzag (or "wavelength").
@@ -35,17 +37,26 @@ All of them have an option for "center" true/false that relates to the turtle an
 
 * **cross stitch** is a version of the cross stitch with a variable length and width. 
 
+![](https://www.turtlestitch.org/static/img/doc/crossstitch.png)
+
 * **zigzag** creates a zigzagged line
 
 ![](https://www.turtlestitch.org/static/img/doc/zigzag.png)
 
 * **z-stitch** makes a zigzag line as well, but with a different pattern.
 
+![](https://www.turtlestitch.org/static/img/doc/zstitch.png)
+
 * **satin stitch** is a very dense zigzag.
+
+![](https://www.turtlestitch.org/static/img/doc/satinstitch.png)
 
 * **tatami stitch** is a fill stitch. It draws dense lines next to each other and it is segmented itself into smaller stitches again (with the interval being what length is for the running stitch) and with a variable offset so that variable fill patterns can be created.
 
 If all of this sounds strange to you, there also is a good intro to various stitch types on the [EduTechWiki](https://edutechwiki.unige.ch/en/Embroidery_stitch_type)
+
+
+![](https://www.turtlestitch.org/static/img/doc/jumpstitch.png)
 
 To define jump stitches we now recommend to use **jump on / jump off** (these are basically renamed versions of pen up / pen down from the pen category)
 
